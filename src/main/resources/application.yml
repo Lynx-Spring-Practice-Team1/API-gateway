@@ -56,6 +56,11 @@ spring:
           predicates:
             - Path=/api/market/**
 
+        - id: ws-relay
+          uri: ${WS_RELAY_URL:ws://market-notifications:8005}
+          predicates:
+            - Path=/api/ws
+
         - id: price-history-service
           uri: ${PRICE_HISTORY_SERVICE_URL:http://price-history-service:3001}
           predicates:

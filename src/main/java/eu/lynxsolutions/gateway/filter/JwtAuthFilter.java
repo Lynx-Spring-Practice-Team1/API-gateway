@@ -27,7 +27,8 @@ public class JwtAuthFilter implements GlobalFilter, Ordered {
     private static final List<String> WHITELIST = List.of(
             "/auth/",
             "/actuator/",
-            "/api/candles");
+            "/api/candles",
+            "/api/ws");
 
     @Value("${jwt.secret}")
     private String jwtSecret;
