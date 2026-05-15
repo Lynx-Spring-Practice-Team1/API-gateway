@@ -66,6 +66,12 @@ spring:
           predicates:
             - Path=/api/candles/**
 
+        - id: bot-service
+          uri: ${BOT_SERVICE_URL:http://bot-service:8000}
+          predicates:
+            - Path=/api/bots/**
+            - Method=GET,POST,PUT,DELETE
+
 jwt:
   secret: ${JWT_SECRET}
 
