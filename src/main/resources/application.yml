@@ -71,6 +71,8 @@ spring:
           predicates:
             - Path=/api/bots/**
             - Method=GET,POST,PUT,DELETE
+          filters:
+            - RewritePath=/api/bots/?(?<segment>.*), /bots/$\{segment}
 
 jwt:
   secret: ${JWT_SECRET}
